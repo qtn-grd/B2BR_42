@@ -1,23 +1,25 @@
 
 *This project has been created as part of the 42 curriculum by qgairaud.*
 
-
 # Born2beroot
 
-## _Description_
+![alt text](born2beroote.png)
+
+
+## 🎯  _Description_
 
 The purpose of this project is to discover, install, and configure a virtual machine.
 It introduces the organization of a Linux operating system and the role of its core components, such as disk partitioning, firewalls, and security policies.
 By exploring user and group management, this project highlights the importance of securing system access and permissions, as well as protecting the operating system from external threats.
 
-## _Instructions_
+## 📖  _Instructions_
 
 While installing and configuring the virtual machine, we are required to discover shell commands and explore the operating system’s configuration files in order to understand where information and directives are stored.
 Below is a summary of the main concepts and commands used throughout the project.
 
 <details>
 
-<summary> Click to see</summary>
+<summary> 😶‍🌫️ Click to see</summary>
 
 
 ### OS :
@@ -231,7 +233,7 @@ Check the VM image checksum:
 
 </details>
 
-## _Resources_
+## 🧟   _Resources_
 
 To complete this project, which differs significantly from other 42 curriculum projects, I had to learn many new concepts related to system administration, such as the kernel, the shell, disk partitioning, and firewall management.
 
