@@ -256,7 +256,7 @@ Finally, IA (ChatGPT) was used as a language support tool to improve clarity and
 
 <details>
 
-<summary>_Project Description_</summary>
+<summary> 🛠️ _Project Description_</summary>
 
 #### Debian VS Rocky Linux
 
